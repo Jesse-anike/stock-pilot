@@ -1,0 +1,4 @@
+date,sku,quantity_sold,current_stock,lead_time_days,target_cover_days
+2026-12-01,SKU-CHAIR,4,12,5,14
+2026-12-02,SKU-CHAIR,6,12,5,14
+2026-12-01,SKU-LAMP,2,20,3,10
